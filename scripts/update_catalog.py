@@ -30,6 +30,7 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
+from email.utils import parsedate_to_datetime
 from typing import Iterable
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -84,12 +85,61 @@ TRAILING_STOPWORDS = {
 }
 
 
+# --- Strict current-catalog filter -------------------------------------------
+# Old articles in official feeds mention retired models (GPT-2, GPT-3,
+# GPT-4.5, ...). Never (re)add legacy models, and purge auto-detected legacy
+# entries already present. Curated entries are never purged automatically.
+LEGACY_MODEL_NAMES = {
+    "gpt2", "gpt3", "gpt35", "gpt35turbo", "gpt4", "gpt4turbo", "gpt41",
+    "gpt41mini", "gpt41nano", "gpt45", "gpt45system", "gpt4o", "gpt4omini",
+    "o1", "o1mini", "o1pro", "o3", "o3mini", "o4mini",
+}
+# Minimum versions accepted for NEW auto-detected models, per family.
+# Raise these as generations move on; anything below is treated as legacy.
+MIN_GPT_VERSION = 6.3
+MIN_O_VERSION = 5
+MIN_GEMINI_VERSION = 4.0
+MIN_CLAUDE_VERSION = 5.2
+# Ignore launch announcements older than this (old feed items resurfacing).
+MAX_ANNOUNCEMENT_AGE_DAYS = 180
+
+
+def is_legacy_model(family_id: str, model_name: str) -> bool:
+    norm = normalize_model_name(model_name)
+    if norm in LEGACY_MODEL_NAMES or norm.endswith("system"):
+        return True
+    lower = model_name.lower()
+    if family_id == "chatgpt":
+        m = re.search(r"gpt-(\d+(?:\.\d+)?)", lower)
+        if m:
+            return float(m.group(1)) < MIN_GPT_VERSION
+        m = re.search(r"\bo(\d+)\b", lower)
+        if m:
+            return int(m.group(1)) < MIN_O_VERSION
+    elif family_id == "gemini":
+        m = re.search(r"gemini\s+(\d+(?:\.\d+)?)", lower)
+        if m:
+            return float(m.group(1)) < MIN_GEMINI_VERSION
+    elif family_id == "claude":
+        m = re.search(r"(\d+(?:\.\d+)?)\s*$", lower)
+        if m:
+            return float(m.group(1)) < MIN_CLAUDE_VERSION
+    return False
+
+
+def is_auto_detected(model: dict) -> bool:
+    tagline = model.get("tagline") or {}
+    return "detectado automáticamente" in str(tagline.get("es", "")) or \
+        "detected official" in str(tagline.get("en", ""))
+
+
 @dataclass(frozen=True)
 class OfficialItem:
     family_id: str
     title: str
     link: str
     summary: str = ""
+    published: dt.datetime | None = None
 
 
 class AnthropicNewsParser(HTMLParser):
@@ -150,6 +200,7 @@ def parse_rss_feed(xml_text: str, family_id: str) -> list[OfficialItem]:
         title = ""
         link = ""
         summary = ""
+        published = None
         for child in elem:
             child_tag = child.tag.rsplit("}", 1)[-1].lower()
             if child_tag == "title" and child.text:
@@ -159,11 +210,19 @@ def parse_rss_feed(xml_text: str, family_id: str) -> list[OfficialItem]:
                     link = child.text.strip()
                 elif child.attrib.get("href"):
                     link = child.attrib["href"].strip()
+            elif child_tag in {"pubdate", "published", "updated", "date"} and child.text:
+                try:
+                    published = parsedate_to_datetime(child.text.strip())
+                except (TypeError, ValueError):
+                    try:
+                        published = dt.datetime.fromisoformat(child.text.strip().replace("Z", "+00:00"))
+                    except ValueError:
+                        published = None
             elif child_tag in {"description", "summary"} and child.text:
                 summary = html.unescape(re.sub(r"<[^>]+>", " ", child.text)).strip()
 
         if title:
-            items.append(OfficialItem(family_id=family_id, title=title, link=link, summary=summary))
+            items.append(OfficialItem(family_id=family_id, title=title, link=link, summary=summary, published=published))
 
     return items
 
@@ -217,7 +276,14 @@ def extract_candidate_models(items: Iterable[OfficialItem]) -> list[tuple[str, s
     candidates: list[tuple[str, str, OfficialItem]] = []
     seen_normalized: set[str] = set()
 
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=MAX_ANNOUNCEMENT_AGE_DAYS)
     for item in items:
+        if item.published is not None:
+            published = item.published
+            if published.tzinfo is None:
+                published = published.replace(tzinfo=dt.timezone.utc)
+            if published < cutoff:
+                continue
         text_to_check = f"{item.title} {item.summary[:240]}"
         if EXCLUDE_KEYWORDS_RE.search(item.title):
             continue
@@ -230,6 +296,9 @@ def extract_candidate_models(items: Iterable[OfficialItem]) -> list[tuple[str, s
                 model_name = clean_extracted_name(match.group(1))
                 norm = normalize_model_name(model_name)
                 if len(norm) < 4 or norm in seen_normalized:
+                    continue
+                if is_legacy_model(item.family_id, model_name):
+                    print(f"[SKIP] Legacy model ignored: {model_name}")
                     continue
                 seen_normalized.add(norm)
                 candidates.append((item.family_id, model_name, item))
@@ -373,6 +442,15 @@ def update_catalog(dry_run: bool = False) -> int:
     catalog = json.loads(MODELS_JSON_PATH.read_text(encoding="utf-8"))
     validate_catalog(catalog)
 
+    before = len(catalog["models"])
+    catalog["models"] = [
+        m for m in catalog["models"]
+        if not (is_auto_detected(m) and is_legacy_model(m.get("familyId", ""), m.get("name", "")))
+    ]
+    removed = before - len(catalog["models"])
+    if removed:
+        print(f"[PURGE] Removed {removed} legacy auto-detected model(s).")
+
     existing_names = {normalize_model_name(m["name"]) for m in catalog["models"]}
     existing_ids = {m["id"] for m in catalog["models"]}
 
@@ -396,7 +474,7 @@ def update_catalog(dry_run: bool = False) -> int:
     today_str = dt.datetime.now(dt.timezone.utc).strftime("%d/%m/%Y")
     date_changed = successful_sources > 0 and catalog.get("lastVerified") != today_str
 
-    if not added and not date_changed:
+    if not added and not removed and not date_changed:
         print("[INFO] No new official model releases and lastVerified is already up to date.")
         return 0
 
@@ -406,7 +484,7 @@ def update_catalog(dry_run: bool = False) -> int:
 
     if dry_run:
         print(
-            f"[DRY-RUN] Would add {len(added)} model(s) and set lastVerified={catalog['lastVerified']}."
+            f"[DRY-RUN] Would remove {removed} legacy and add {len(added)} model(s) and set lastVerified={catalog['lastVerified']}."
         )
         return 0
 
@@ -416,7 +494,7 @@ def update_catalog(dry_run: bool = False) -> int:
     temp_path.replace(MODELS_JSON_PATH)
     print(
         f"[OK] Updated {MODELS_JSON_PATH.name} "
-        f"(new models: {len(added)}, lastVerified: {catalog['lastVerified']})."
+        f"(removed legacy: {removed}, new models: {len(added)}, lastVerified: {catalog['lastVerified']})."
     )
     return 0
 
