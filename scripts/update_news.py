@@ -103,6 +103,55 @@ class OfflineTranslator:
         return out.strip() or None
 
 
+# Glosario protegido: nombres y siglas que el traductor nunca debe tocar
+# (Anthropic salía como «Antrópico», AI R&D y Class A quedaban destrozados).
+# Se sustituyen por marcadores ZQXnZQX antes de traducir y se restauran
+# (@@n@@ lo destroza el modelo; ZQXnZQX sobrevive intacto, probado)
+# después; Class A se restaura ya en español como «Clase A».
+PROTECTED_TERMS = [
+    ("Google Gemini", "Google Gemini"),
+    ("AI R&D", "AI R&D"),
+    ("Class A", "Clase A"),
+    ("Anthropic", "Anthropic"),
+    ("OpenAI", "OpenAI"),
+    ("DeepMind", "DeepMind"),
+    ("ChatGPT", "ChatGPT"),
+    ("Claude", "Claude"),
+    ("Opus", "Opus"),
+    ("Sonnet", "Sonnet"),
+    ("Haiku", "Haiku"),
+    ("PBC", "PBC"),
+    ("IPO", "IPO"),
+]
+_PROTECTED_RE = [
+    (re.compile(r"\b" + re.escape(term) + r"\b", re.IGNORECASE), restored)
+    for term, restored in PROTECTED_TERMS
+]
+# Limpieza posterior por si algo se escapa: nunca «Antrópico».
+_ANTHROPIC_FIX_RE = re.compile(r"\bantr[oó]pic[oa]s?\b", re.IGNORECASE)
+
+
+def _protect(text):
+    """Sustituye términos protegidos por ZQXnZQX; devuelve (texto, lista)."""
+    found = []
+
+    def repl(match, restored):
+        found.append(restored)
+        return f"ZQX{len(found) - 1}ZQX"
+
+    for pattern, restored in _PROTECTED_RE:
+        text = pattern.sub(lambda m, r=restored: repl(m, r), text)
+    return text, found
+
+
+def _restore(text, found):
+    for i, restored in enumerate(found):
+        # Insensible a mayúsculas: las variantes de reintento lo bajan.
+        text = re.sub(r"ZQX\s*" + str(i) + r"\s*ZQX", restored, text,
+                      flags=re.IGNORECASE)
+    return _ANTHROPIC_FIX_RE.sub("Anthropic", text)
+
+
 def _sentence_case(text):
     """'Advancing the Model Hardware Standard with Arm' ->
     'Advancing the model hardware standard with Arm' (conserva siglas)."""
@@ -121,6 +170,8 @@ def translate_with_retry(translator, original):
     """Traduce; si queda idéntico al inglés, reintenta con variantes
     (punto final, minúsculas tipo frase) tras una pausa breve antes de
     rendirse y dejar el inglés como respaldo."""
+    protected, found = _protect(original)
+    original, raw_original = protected, original
     variants = [original]
     if not original.rstrip().endswith((".", "!", "?")):
         variants.append(original.rstrip() + ".")
@@ -147,9 +198,9 @@ def translate_with_retry(translator, original):
             result = result[:-1].rstrip()
         if result.lower() != original.lower():
             # Recupera la mayúscula inicial si la variante iba en minúscula.
-            if original[:1].isupper() and result[:1].islower():
+            if raw_original[:1].isupper() and result[:1].islower():
                 result = result[:1].upper() + result[1:]
-            return result
+            return _restore(result, found)
     return None
 
 
