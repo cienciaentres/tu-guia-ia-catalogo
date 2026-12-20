@@ -2,9 +2,14 @@
 """Actualiza news.json con novedades oficiales de Anthropic, Gemini y OpenAI.
 
 Independiente de update_catalog.py / models.json: no los lee ni los toca.
-Biblioteca estándar + deep-translator (gratuita, sin clave de API) para
-añadir title_es/summary_es; si la librería falta o una traducción falla,
-se deja el texto original en inglés y el script sigue.
+Biblioteca estándar + traducción OFFLINE con el modelo en->es de Argos
+Translate (ctranslate2 + sentencepiece, gratuito y sin clave) para añadir
+title_es/summary_es. Se probó deep-translator/GoogleTranslator y MyMemory
+y ambos devuelven 429 TooManyRequests desde IPs compartidas (VM y GitHub
+Actions), así que se traduce en local con el modelo, sin depender de
+límites de ningún servicio. Si faltan las librerías, el modelo no se puede
+descargar o una traducción falla, se deja el texto original en inglés y
+el script sigue.
 
 Fuentes oficiales:
 - OpenAI:    RSS https://openai.com/news/rss.xml
@@ -17,12 +22,14 @@ Fuentes oficiales:
 """
 import gzip
 import html
+import io
 import json
+import os
 import re
 import sys
-import time
 import urllib.request
 import xml.etree.ElementTree as ET
+import zipfile
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -39,49 +46,93 @@ RSS_SOURCES = [
 ]
 ANTHROPIC_NEWS = "https://www.anthropic.com/news"
 
-try:
-    from deep_translator import GoogleTranslator
-except Exception:  # sin la librería, title_es/summary_es = original
-    GoogleTranslator = None
+# --- Traducción offline en->es (modelo de Argos Translate) -----------------
+# Solo hacen falta ctranslate2 + sentencepiece (sin stanza/torch, que es lo
+# que hace pesado a argostranslate completo). El paquete .argosmodel es un
+# zip con el modelo ctranslate2 y el sentencepiece; se descarga una vez
+# (~84 MB) a la caché y se reutiliza (en Actions, con actions/cache).
+ARGOS_MODEL_URL = "https://argos-net.com/v1/translate-en_es-1_0.argosmodel"
+ARGOS_CACHE = Path(os.environ.get(
+    "ARGOS_MODEL_DIR",
+    Path.home() / ".cache" / "tu-guia-ia" / "translate-en_es"))
 
 
-def translate_es(text):
-    """Traduce a español; ante cualquier fallo devuelve el original."""
-    if not text or GoogleTranslator is None:
-        return text
-    for attempt in range(2):
-        try:
-            result = GoogleTranslator(source="auto",
-                                      target="es").translate(text)
-            time.sleep(0.6)  # Google limita a ~5 peticiones/segundo
-            return result.strip() if result and result.strip() else text
-        except Exception as exc:
-            if attempt == 1:
-                print(f"Aviso: traducción falló, dejo original: {exc}",
-                      file=sys.stderr)
-                return text
-            time.sleep(3)  # espera ante límite temporal
+class OfflineTranslator:
+    """Traduce en->es en local; si algo falla, translate() devuelve None."""
+
+    def __init__(self):
+        import ctranslate2
+        import sentencepiece as spm
+
+        model_dir = self._ensure_model()
+        self.sp = spm.SentencePieceProcessor(
+            model_file=str(model_dir / "sentencepiece.model"))
+        self.translator = ctranslate2.Translator(
+            str(model_dir / "model"), device="cpu")
+
+    @staticmethod
+    def _ensure_model():
+        model_dir = ARGOS_CACHE / "en_es"
+        if (model_dir / "model" / "model.bin").exists():
+            return model_dir
+        print("Descargando modelo de traducción en->es (~84 MB)…",
+              file=sys.stderr)
+        req = urllib.request.Request(ARGOS_MODEL_URL, headers=UA)
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            data = resp.read()
+        ARGOS_CACHE.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(io.BytesIO(data)) as zf:
+            # Solo el modelo y el sentencepiece; stanza/ no hace falta.
+            for name in zf.namelist():
+                if name.startswith("en_es/model/") or \
+                        name == "en_es/sentencepiece.model":
+                    zf.extract(name, ARGOS_CACHE)
+        return model_dir
+
+    def translate(self, text):
+        if not text:
+            return text
+        # Por frases: el modelo rinde mejor con frases sueltas.
+        pieces = [p for p in re.split(r"(?<=[.!?])\s+", text) if p.strip()]
+        batch = [self.sp.encode(p, out_type=str) for p in pieces]
+        results = self.translator.translate_batch(batch, beam_size=4)
+        out = " ".join(
+            self.sp.decode(r.hypotheses[0]).strip()
+            for r in results if r.hypotheses)
+        return out.strip() or None
 
 
 def add_spanish(items):
+    try:
+        translator = OfflineTranslator()
+    except Exception as exc:
+        print(f"Aviso: sin traductor offline ({exc}); "
+              "title_es/summary_es quedan en inglés.", file=sys.stderr)
+        translator = None
     fallbacks = 0
     for i, item in enumerate(items):
-        title_es = translate_es(item["title"])
-        summary_es = translate_es(item["summary"])
-        if title_es == item["title"] and item["title"]:
-            fallbacks += 1
+        translated = {}
+        for field in ("title", "summary"):
+            original = item[field]
+            result = None
+            if translator is not None and original:
+                try:
+                    result = translator.translate(original)
+                except Exception as exc:
+                    print(f"Aviso: traducción falló, dejo original: {exc}",
+                          file=sys.stderr)
+            if original and not result:
+                fallbacks += 1
+            translated[field] = result or original
         items[i] = {
             "title": item["title"],
-            "title_es": title_es,
+            "title_es": translated["title"],
             "company": item["company"],
             "published_at": item["published_at"],
             "summary": item["summary"],
-            "summary_es": summary_es,
+            "summary_es": translated["summary"],
             "url": item["url"],
         }
-    if GoogleTranslator is None:
-        print("Aviso: deep-translator no instalado; "
-              "title_es/summary_es quedan en inglés.", file=sys.stderr)
     return fallbacks
 # Categorías del listado de Anthropic que no son noticias
 ANTHROPIC_SKIP = {
@@ -227,7 +278,7 @@ def main():
     unique = unique[:MAX_ITEMS]
     fallbacks = add_spanish(unique)
     if fallbacks:
-        print(f"Aviso: {fallbacks} títulos quedaron sin traducir "
+        print(f"Aviso: {fallbacks} textos quedaron sin traducir "
               "(respaldo en inglés).", file=sys.stderr)
 
     payload = {
