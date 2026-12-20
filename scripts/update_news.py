@@ -27,6 +27,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
@@ -36,7 +37,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "news.json"
-MAX_ITEMS = 20
+MAX_PER_COMPANY = 8  # al menos las 8 más recientes de cada compañía
 UA = {"User-Agent": "Mozilla/5.0 (compatible; tu-guia-ia-news/1.0)"}
 
 RSS_SOURCES = [
@@ -102,6 +103,56 @@ class OfflineTranslator:
         return out.strip() or None
 
 
+def _sentence_case(text):
+    """'Advancing the Model Hardware Standard with Arm' ->
+    'Advancing the model hardware standard with Arm' (conserva siglas)."""
+    words = text.split()
+    out = []
+    for i, w in enumerate(words):
+        core = w.strip(".,;:!?()\"'")
+        if i and core[:1].isupper() and not core.isupper() and \
+                core.lower() not in ("arm",):
+            w = w[:1].lower() + w[1:]
+        out.append(w)
+    return " ".join(out)
+
+
+def translate_with_retry(translator, original):
+    """Traduce; si queda idéntico al inglés, reintenta con variantes
+    (punto final, minúsculas tipo frase) tras una pausa breve antes de
+    rendirse y dejar el inglés como respaldo."""
+    variants = [original]
+    if not original.rstrip().endswith((".", "!", "?")):
+        variants.append(original.rstrip() + ".")
+    sc = _sentence_case(original)
+    if sc != original:
+        variants.append(sc)
+    if original.lower() != original:
+        variants.append(original.lower())
+    for attempt, variant in enumerate(variants):
+        if attempt:
+            time.sleep(0.3)
+        try:
+            result = translator.translate(variant)
+        except Exception as exc:
+            print(f"Aviso: traducción falló, reintento: {exc}",
+                  file=sys.stderr)
+            continue
+        if not result:
+            continue
+        result = result.strip()
+        # Quita el punto que añadimos nosotros si el original no lo tenía.
+        if variant.endswith(".") and not original.rstrip().endswith(".") \
+                and result.endswith("."):
+            result = result[:-1].rstrip()
+        if result.lower() != original.lower():
+            # Recupera la mayúscula inicial si la variante iba en minúscula.
+            if original[:1].isupper() and result[:1].islower():
+                result = result[:1].upper() + result[1:]
+            return result
+    return None
+
+
 def add_spanish(items):
     try:
         translator = OfflineTranslator()
@@ -116,11 +167,7 @@ def add_spanish(items):
             original = item[field]
             result = None
             if translator is not None and original:
-                try:
-                    result = translator.translate(original)
-                except Exception as exc:
-                    print(f"Aviso: traducción falló, dejo original: {exc}",
-                          file=sys.stderr)
+                result = translate_with_retry(translator, original)
             if original and not result:
                 fallbacks += 1
             translated[field] = result or original
@@ -195,7 +242,7 @@ def from_rss(company, url):
     return items
 
 
-def from_anthropic(limit=10):
+def from_anthropic(limit=16):
     page = re.sub(r"<script.*?</script>", " ", fetch(ANTHROPIC_NEWS), flags=re.S)
     found = {}  # slug -> {"title":..., "summary":...}
     for href, body in re.findall(r'<a[^>]+href="(/news/[^"]+)"[^>]*>(.*?)</a>',
@@ -274,8 +321,16 @@ def main():
             seen.add(item["url"])
             seen.add(key)
             unique.append(item)
+    # Al menos las MAX_PER_COMPANY más recientes de CADA compañía por
+    # separado (así Anthropic siempre tiene presencia), y luego todas
+    # ordenadas de más reciente a más antigua.
     unique.sort(key=lambda n: n["published_at"], reverse=True)
-    unique = unique[:MAX_ITEMS]
+    counts, selected = {}, []
+    for item in unique:
+        if counts.get(item["company"], 0) < MAX_PER_COMPANY:
+            counts[item["company"]] = counts.get(item["company"], 0) + 1
+            selected.append(item)
+    unique = sorted(selected, key=lambda n: n["published_at"], reverse=True)
     fallbacks = add_spanish(unique)
     if fallbacks:
         print(f"Aviso: {fallbacks} textos quedaron sin traducir "
