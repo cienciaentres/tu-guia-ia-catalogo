@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:11:15Z",
+  "updated_at": "2026-12-20T04:13:49Z",
   "count": 20,
   "news": [
     {
@@ -53,7 +53,7 @@
       "company": "openai",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "summary_es": "GPT-5.6 acelera las revisiones y cortes de uso token en comparación con GPT-5.5, mientras que GPT-6 aumenta la parte de los resultados de fallos los usuarios actúan en un 20%.",
+      "summary_es": "GPT-5.6 acelera el uso de opiniones y cortes de token en comparación con GPT-5.5, mientras que GPT-6 aumenta la parte de los resultados de fallos los usuarios actúan en un 20%.",
       "url": "https://openai.com/business/customer-stories/qodo"
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "title": "What artists taught us about creative tools in 2026",
-      "title_es": "Lo que los artistas nos enseñaron sobre las herramientas creativas en 2026",
+      "title_es": "Lo que los artistas nos enseñaron sobre herramientas creativas en 2026",
       "company": "gemini",
       "published_at": "2026-12-17T14:00:00Z",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
@@ -112,7 +112,7 @@
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
-      "title_es": "PerfectTed está haciendo de AI la ventaja de todos",
+      "title_es": "PerfectTed está haciendo la ventaja de AI todo el mundo",
       "company": "openai",
       "published_at": "2026-12-17T00:00:00Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -143,7 +143,7 @@
       "company": "openai",
       "published_at": "2026-12-16T00:00:00Z",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "summary_es": "Descubra cómo Deutsche Telekom utiliza los modelos OpenAI y Codex para construir la traducción de IA en tiempo real en llamadas telefónicas, romper barreras lingüísticas y acelerar la innovación.",
+      "summary_es": "Descubra cómo Deutsche Telekom utiliza los modelos OpenAI y Codex para construir la traducción de IA en tiempo real en llamadas telefónicas, rompiendo barreras lingüísticas y acelerando la innovación.",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
