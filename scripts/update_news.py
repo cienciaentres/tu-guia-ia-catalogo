@@ -2,7 +2,9 @@
 """Actualiza news.json con novedades oficiales de Anthropic, Gemini y OpenAI.
 
 Independiente de update_catalog.py / models.json: no los lee ni los toca.
-Solo biblioteca estándar de Python (sin pip).
+Biblioteca estándar + deep-translator (gratuita, sin clave de API) para
+añadir title_es/summary_es; si la librería falta o una traducción falla,
+se deja el texto original en inglés y el script sigue.
 
 Fuentes oficiales:
 - OpenAI:    RSS https://openai.com/news/rss.xml
@@ -18,6 +20,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -35,6 +38,51 @@ RSS_SOURCES = [
     ("gemini", "https://deepmind.google/blog/feed/basic/"),
 ]
 ANTHROPIC_NEWS = "https://www.anthropic.com/news"
+
+try:
+    from deep_translator import GoogleTranslator
+except Exception:  # sin la librería, title_es/summary_es = original
+    GoogleTranslator = None
+
+
+def translate_es(text):
+    """Traduce a español; ante cualquier fallo devuelve el original."""
+    if not text or GoogleTranslator is None:
+        return text
+    for attempt in range(2):
+        try:
+            result = GoogleTranslator(source="auto",
+                                      target="es").translate(text)
+            time.sleep(0.6)  # Google limita a ~5 peticiones/segundo
+            return result.strip() if result and result.strip() else text
+        except Exception as exc:
+            if attempt == 1:
+                print(f"Aviso: traducción falló, dejo original: {exc}",
+                      file=sys.stderr)
+                return text
+            time.sleep(3)  # espera ante límite temporal
+
+
+def add_spanish(items):
+    fallbacks = 0
+    for i, item in enumerate(items):
+        title_es = translate_es(item["title"])
+        summary_es = translate_es(item["summary"])
+        if title_es == item["title"] and item["title"]:
+            fallbacks += 1
+        items[i] = {
+            "title": item["title"],
+            "title_es": title_es,
+            "company": item["company"],
+            "published_at": item["published_at"],
+            "summary": item["summary"],
+            "summary_es": summary_es,
+            "url": item["url"],
+        }
+    if GoogleTranslator is None:
+        print("Aviso: deep-translator no instalado; "
+              "title_es/summary_es quedan en inglés.", file=sys.stderr)
+    return fallbacks
 # Categorías del listado de Anthropic que no son noticias
 ANTHROPIC_SKIP = {
     "announcements", "features", "safeguards", "security", "policy",
@@ -177,6 +225,10 @@ def main():
             unique.append(item)
     unique.sort(key=lambda n: n["published_at"], reverse=True)
     unique = unique[:MAX_ITEMS]
+    fallbacks = add_spanish(unique)
+    if fallbacks:
+        print(f"Aviso: {fallbacks} títulos quedaron sin traducir "
+              "(respaldo en inglés).", file=sys.stderr)
 
     payload = {
         "updated_at": datetime.now(timezone.utc)
