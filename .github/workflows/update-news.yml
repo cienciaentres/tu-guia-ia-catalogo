@@ -22,8 +22,14 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Instalar deep-translator (traducción gratuita, sin clave)
-        run: pip install deep-translator
+      - name: Instalar traductor offline (ctranslate2 + sentencepiece)
+        run: pip install "ctranslate2>=4,<5" "sentencepiece>=0.2,<0.3"
+
+      - name: Cachear el modelo de traducción en->es (~84 MB)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/tu-guia-ia/translate-en_es
+          key: argos-translate-en-es-1_0
       - name: Generar news.json desde las fuentes oficiales
         run: python scripts/update_news.py
       - name: Commit solo si news.json ha cambiado
