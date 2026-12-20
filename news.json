@@ -1,0 +1,146 @@
+{
+  "updated_at": "2026-12-20T03:43:44Z",
+  "count": 20,
+  "news": [
+    {
+      "title": "Introducing Gemini Helium",
+      "company": "gemini",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "company": "openai",
+      "published_at": "2026-12-18T11:30:00Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "company": "openai",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "company": "openai",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "company": "openai",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "company": "openai",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "title": "Market beyond your means",
+      "company": "openai",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "company": "openai",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "company": "anthropic",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "Global post-election report",
+      "company": "openai",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "company": "gemini",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "company": "gemini",
+      "published_at": "2026-12-17T14:00:00Z",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "company": "openai",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "company": "gemini",
+      "published_at": "2026-12-16T20:00:00Z",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "company": "gemini",
+      "published_at": "2026-12-16T16:00:00Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "company": "openai",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "company": "openai",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "company": "anthropic",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "company": "gemini",
+      "published_at": "2026-12-15T21:00:00Z",
+      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "company": "gemini",
+      "published_at": "2026-12-15T18:01:30Z",
+      "summary": "",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    }
+  ]
+}
