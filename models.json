@@ -1,0 +1,708 @@
+{
+  "schemaVersion": 1,
+  "lastVerified": "17/12/2026",
+  "families": [
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "pricingUrl": "https://gemini.google/subscriptions/"
+    },
+    {
+      "id": "claude",
+      "name": "Anthropic Claude",
+      "pricingUrl": "https://claude.com/pricing"
+    },
+    {
+      "id": "chatgpt",
+      "name": "OpenAI ChatGPT",
+      "pricingUrl": "https://chatgpt.com/pricing"
+    }
+  ],
+  "models": [
+    {
+      "id": "gemini_auto",
+      "familyId": "gemini",
+      "name": "Auto",
+      "access": "FREE",
+      "tagline": {
+        "es": "Modo de selección automática, no es un modelo independiente",
+        "en": "Automatic selection mode, not a standalone model"
+      },
+      "consumptionLevel": "LOW",
+      "consumptionLabel": {
+        "es": "Consumo bajo · Ajusta el esfuerzo para cuidar tu límite",
+        "en": "Low usage · Adjusts effort automatically to save your quota"
+      },
+      "reasoningTier": "AUTO",
+      "reasoningRecommendation": {
+        "es": "Auto ajusta el nivel de razonamiento por sí solo según la dificultad de cada pregunta.",
+        "en": "Auto adjusts the thinking level by itself based on the difficulty of each question."
+      },
+      "mainUse": {
+        "es": "Es la única opción disponible en el plan gratuito de Gemini: elige por ti el modelo y el nivel de razonamiento en cada consulta. Nota: en preguntas difíciles, Auto puede recurrir automáticamente a Gemini Helium.",
+        "en": "The only option available on Gemini's free plan: it picks the model and thinking level for each prompt. Note: on harder questions, Auto can sometimes use Gemini Helium automatically."
+      },
+      "practicalExample": {
+        "es": "«Resúmeme este hilo de 6 correos del colegio en 3 puntos con las fechas clave que debo apuntar.»",
+        "en": "\"Summarize this 6-email school thread into 3 bullet points with the key dates I need to save.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes y documentos (según las funciones activas en tu plan).",
+        "en": "Text, images, and documents (depending on the features active in your plan)."
+      },
+      "contextCapacity": {
+        "es": "Variable según el plan: suficiente para charlas largas y documentos habituales.",
+        "en": "Varies by plan: enough for long chats and everyday documents."
+      },
+      "speedDepthBalance": {
+        "es": "Prioriza la rapidez y solo dedica más análisis cuando detecta una consulta exigente.",
+        "en": "Prioritizes speed and only adds deeper analysis when a prompt looks demanding."
+      },
+      "availablePlans": {
+        "es": "Plan gratuito de Gemini (también disponible en planes de pago).",
+        "en": "Gemini Free plan (also available on paid plans)."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: no tienes que elegir nada y cuida tu límite. Evítalo si necesitas controlar a mano el modelo o máxima profundidad.",
+        "en": "Strength: zero setup and protects your quota. Skip it when you need manual model control or maximum depth."
+      },
+      "recommendedTasks": [
+        "daily_questions",
+        "research"
+      ]
+    },
+    {
+      "id": "gemini_helium",
+      "familyId": "gemini",
+      "name": "Gemini Helium",
+      "access": "PAID",
+      "tagline": {
+        "es": "Sucesor de Gemini 4 Hydrogen: más rápido y eficiente para el día a día",
+        "en": "Successor to Gemini 4 Hydrogen: faster and more efficient everyday model"
+      },
+      "consumptionLevel": "LOW",
+      "consumptionLabel": {
+        "es": "Consumo bajo · Más rápido usando bastantes menos tokens",
+        "en": "Low usage · Faster while using far fewer tokens"
+      },
+      "reasoningTier": "FAST",
+      "reasoningRecommendation": {
+        "es": "Con el selector de nivel de razonamiento (bajo, medio o alto), conviene dejarlo en bajo o medio para mantener máxima rapidez.",
+        "en": "In the thinking level selector (Low, Medium, or High), keep it on Low or Medium for maximum speed."
+      },
+      "mainUse": {
+        "es": "Sucesor directo de Gemini 4 Hydrogen para tareas cotidianas, programación rápida y flujos de varios pasos, con más velocidad y usando bastantes menos tokens.",
+        "en": "Direct successor to Gemini 4 Hydrogen for everyday tasks, fast coding, and multi-step workflows, with greater speed while using far fewer tokens."
+      },
+      "practicalExample": {
+        "es": "«Ordena esta lista de tareas de la semana por prioridad y redáctame un mensaje breve para confirmar la reunión.»",
+        "en": "\"Sort this weekly to-do list by priority and draft a short message confirming the meeting.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes, documentos (PDF/hojas), audio y vídeo de forma nativa.",
+        "en": "Text, images, documents (PDFs/spreadsheets), audio, and video natively."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia (1 millón de tokens): admite libros completos o varios documentos largos a la vez.",
+        "en": "Very large (1 million tokens): handles full books or multiple long documents at once."
+      },
+      "speedDepthBalance": {
+        "es": "Más velocidad y eficiencia usando bastantes menos tokens, con buena profundidad para flujos de varios pasos.",
+        "en": "Higher speed and efficiency using far fewer tokens, with solid depth for multi-step workflows."
+      },
+      "availablePlans": {
+        "es": "Automático en el plan gratuito; selección manual en Google AI Plus, Pro y Ultra.",
+        "en": "Automatic on the free plan; manual selection on Google AI Plus, Pro, and Ultra."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: rapidez, gran memoria y bajo consumo. Evítalo en decisiones técnicas muy delicadas donde encajan mejor Neon o Carbon.",
+        "en": "Strength: speed, huge context, and low usage. Skip it for very delicate technical decisions where Neon or Carbon fit better."
+      },
+      "recommendedTasks": [
+        "daily_questions",
+        "coding",
+        "research"
+      ]
+    },
+    {
+      "id": "gemini_neon",
+      "familyId": "gemini",
+      "name": "Gemini 4 Neon",
+      "access": "PAID",
+      "tagline": {
+        "es": "Equilibrio sólido para análisis, programación y tareas de varios pasos",
+        "en": "Solid balance for analysis, coding, and multi-step workflows"
+      },
+      "consumptionLevel": "MEDIUM",
+      "consumptionLabel": {
+        "es": "Consumo medio · Muy buen equilibrio para uso diario",
+        "en": "Medium usage · Great balance for daily productivity"
+      },
+      "reasoningTier": "BALANCED",
+      "reasoningRecommendation": {
+        "es": "En el selector de nivel de razonamiento (bajo, medio o alto), lo ideal es usarlo en medio o alto según el reto.",
+        "en": "In the thinking level selector (Low, Medium, or High), Medium or High works best depending on complexity."
+      },
+      "mainUse": {
+        "es": "Analizar PDFs extensos, comparar fuentes, preparar informes claros y programar funciones de varios pasos.",
+        "en": "Analyzing lengthy PDFs, comparing sources, drafting clear reports, and multi-step coding."
+      },
+      "practicalExample": {
+        "es": "«Lee estas 30 páginas de condiciones del seguro y dime en una tabla qué cubre y qué exclusiones tiene.»",
+        "en": "\"Read these 30 pages of insurance terms and summarize coverage and exclusions in a simple table.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes, documentos (PDF/hojas), audio y vídeo de forma nativa.",
+        "en": "Text, images, documents (PDFs/spreadsheets), audio, and video natively."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia: trabaja sin perder el hilo con informes largos y varios archivos.",
+        "en": "Very large: keeps track of long reports and multiple files without losing context."
+      },
+      "speedDepthBalance": {
+        "es": "Equilibrado: buena profundidad de análisis manteniendo tiempos de respuesta ágiles.",
+        "en": "Balanced: strong analytical depth while keeping response times brisk."
+      },
+      "availablePlans": {
+        "es": "Google AI Pro y Google AI Ultra.",
+        "en": "Google AI Pro and Google AI Ultra."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: todoterreno fiable para documentos y código. Evítalo en consultas triviales donde basta con Helium o Auto.",
+        "en": "Strength: reliable all-rounder for documents and coding. Skip it for quick trivia where Auto or Helium suffice."
+      },
+      "recommendedTasks": [
+        "research",
+        "coding",
+        "daily_questions"
+      ]
+    },
+    {
+      "id": "gemini_carbon",
+      "familyId": "gemini",
+      "name": "Gemini 4 Carbon",
+      "access": "PAID",
+      "tagline": {
+        "es": "Máximo razonamiento para programación avanzada y proyectos largos",
+        "en": "Strongest reasoning for advanced coding and long-horizon projects"
+      },
+      "consumptionLevel": "HIGH",
+      "consumptionLabel": {
+        "es": "Consumo alto · Resérvalo para análisis exigentes",
+        "en": "High usage · Save it for demanding analysis"
+      },
+      "reasoningTier": "DEEP",
+      "reasoningRecommendation": {
+        "es": "En el selector de nivel de razonamiento (bajo, medio o alto), selecciona el nivel alto cuando necesites una revisión exhaustiva.",
+        "en": "In the thinking level selector (Low, Medium, or High), pick High when you need thorough deep reasoning."
+      },
+      "mainUse": {
+        "es": "Investigación exhaustiva con múltiples archivos, programación avanzada y proyectos complejos de largo recorrido.",
+        "en": "Thorough multi-file research, advanced coding, and complex long-horizon projects."
+      },
+      "practicalExample": {
+        "es": "«Cruza estos tres informes anuales de gastos y detecta dónde han subido los costes y qué partidas se duplican.»",
+        "en": "\"Cross-check these three annual expense reports to spot rising costs and duplicated budget items.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes, documentos (PDF/hojas), audio y vídeo de forma nativa.",
+        "en": "Text, images, documents (PDFs/spreadsheets), audio, and video natively."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia: pensada para cruzar decenas de documentos o proyectos completos.",
+        "en": "Very large: built to cross-check dozens of documents or entire projects."
+      },
+      "speedDepthBalance": {
+        "es": "Más lento a propósito: prioriza la máxima profundidad y precisión sobre la rapidez.",
+        "en": "Deliberately slower: trades speed for maximum depth and accuracy."
+      },
+      "availablePlans": {
+        "es": "Google AI Ultra (y acceso limitado según el plan).",
+        "en": "Google AI Ultra (and limited access on select tiers)."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: brillante en análisis largos y multimodales complejos. Evítalo en tareas rápidas porque consume mucha cuota.",
+        "en": "Strength: excels at long, complex multimodal analysis. Skip it for quick tasks since it burns quota fast."
+      },
+      "recommendedTasks": [
+        "research",
+        "complex_architecture",
+        "coding"
+      ]
+    },
+    {
+      "id": "claude_fast",
+      "familyId": "claude",
+      "name": "Claude Haiku 5.5",
+      "access": "FREE",
+      "tagline": {
+        "es": "Ligero, muy directo y con redacción natural para tareas ágiles",
+        "en": "Light, direct, and natural writing for fast everyday tasks"
+      },
+      "consumptionLevel": "LOW",
+      "consumptionLabel": {
+        "es": "Consumo bajo · Ideal para repetir muchas consultas",
+        "en": "Low usage · Ideal for frequent back-and-forth chats"
+      },
+      "reasoningTier": "FAST",
+      "reasoningRecommendation": {
+        "es": "Razonamiento rápido y directo: responde sin rodeos cuando ya tienes claro qué pedirle.",
+        "en": "Fast, direct reasoning: replies right away when you already know what you need."
+      },
+      "mainUse": {
+        "es": "Redactar mensajes breves, corregir ortografía, aclarar dudas rápidas y hacer pequeños ajustes de código.",
+        "en": "Drafting short messages, proofreading, quick Q&A, and small code tweaks."
+      },
+      "practicalExample": {
+        "es": "«Reescribe este mensaje para un cliente diciendo amablemente que el pedido llegará el jueves por la mañana.»",
+        "en": "\"Rewrite this note to a client politely letting them know the order will arrive Thursday morning.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes y documentos/PDF (sin entrada nativa de audio ni vídeo).",
+        "en": "Text, images, and PDFs/documents (no native audio or video input)."
+      },
+      "contextCapacity": {
+        "es": "Amplia: maneja con soltura chats extensos y documentos largos.",
+        "en": "Large: comfortably handles long chats and lengthy documents."
+      },
+      "speedDepthBalance": {
+        "es": "Máxima velocidad con análisis ligero para respuestas casi inmediatas.",
+        "en": "Maximum speed with light analysis for near-instant replies."
+      },
+      "availablePlans": {
+        "es": "Claude Free, Pro, Max y Ultra.",
+        "en": "Claude Free, Pro, Max, and Ultra."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: rapidez y redacción muy natural gastando muy poco. Evítalo si necesitas resolver problemas complejos de varios pasos.",
+        "en": "Strength: fast, natural writing with minimal quota use. Skip it for complex multi-step problem-solving."
+      },
+      "recommendedTasks": [
+        "daily_questions",
+        "coding"
+      ]
+    },
+    {
+      "id": "claude_balanced",
+      "familyId": "claude",
+      "name": "Claude Sonnet 5.5",
+      "access": "FREE",
+      "tagline": {
+        "es": "Referente cotidiano para programar con precisión y redactar con claridad",
+        "en": "Everyday go-to for accurate coding and clear, structured writing"
+      },
+      "consumptionLevel": "MEDIUM",
+      "consumptionLabel": {
+        "es": "Consumo medio · El caballo de batalla para trabajar a diario",
+        "en": "Medium usage · Reliable daily workhorse"
+      },
+      "reasoningTier": "BALANCED",
+      "reasoningRecommendation": {
+        "es": "Razonamiento equilibrado: piensa lo justo para evitar fallos de lógica sin hacerte esperar de más.",
+        "en": "Balanced reasoning: thinks enough to prevent logic bugs without slowing you down."
+      },
+      "mainUse": {
+        "es": "Escribir y depurar código, estructurar especificaciones técnicas y redactar textos profesionales bien cuidados.",
+        "en": "Writing and debugging code, structuring technical specs, and crafting polished professional writing."
+      },
+      "practicalExample": {
+        "es": "«Ayúdame a crear un formulario de registro en mi web y explícame paso a paso cómo validar el correo.»",
+        "en": "\"Help me build a signup form for my website and explain step by step how to validate the email.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes y documentos/PDF (sin entrada nativa de audio ni vídeo).",
+        "en": "Text, images, and PDFs/documents (no native audio or video input)."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia: abarca informes extensos y grandes bloques de código sin perder detalle.",
+        "en": "Very large: covers long reports and big codebases without losing detail."
+      },
+      "speedDepthBalance": {
+        "es": "Muy equilibrado: gran calidad de análisis con tiempos de espera cortos.",
+        "en": "Well balanced: strong analytical quality with short wait times."
+      },
+      "availablePlans": {
+        "es": "Claude Free (con límites diarios), Pro, Max y Ultra.",
+        "en": "Claude Free (with usage caps), Pro, Max, and Ultra."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: excelente relación calidad/consumo en código y escritura. Evítalo si necesitas procesar audio/vídeo o el máximo razonamiento.",
+        "en": "Strength: standout quality-to-usage balance for coding and writing. Skip it for native audio/video or peak reasoning."
+      },
+      "recommendedTasks": [
+        "coding",
+        "complex_architecture",
+        "research"
+      ]
+    },
+    {
+      "id": "claude_deep",
+      "familyId": "claude",
+      "name": "Claude Opus 5.5",
+      "access": "PAID",
+      "tagline": {
+        "es": "Máximo criterio en ingeniería de software y decisiones delicadas",
+        "en": "Top-tier judgment for software engineering and nuanced decisions"
+      },
+      "consumptionLevel": "HIGH",
+      "consumptionLabel": {
+        "es": "Consumo alto · Úsalo cuando la precisión sea crítica",
+        "en": "High usage · Use when accuracy is critical"
+      },
+      "reasoningTier": "DEEP",
+      "reasoningRecommendation": {
+        "es": "Razonamiento adaptativo alto: analiza casos límite, dependencias y riesgos antes de proponer una solución.",
+        "en": "High adaptive reasoning: evaluates edge cases, dependencies, and trade-offs before answering."
+      },
+      "mainUse": {
+        "es": "Refactorizar módulos complejos, resolver errores difíciles de reproducir y tomar decisiones técnicas de alto impacto.",
+        "en": "Refactoring complex modules, tracking down elusive bugs, and making high-stakes technical decisions."
+      },
+      "practicalExample": {
+        "es": "«Revisa estos 4 archivos de mi tienda online y dime por qué a veces se cobra dos veces si el usuario pulsa rápido.»",
+        "en": "\"Review these 4 checkout files and find why rapid double-taps sometimes charge the user twice.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes y documentos/PDF (sin entrada nativa de audio ni vídeo).",
+        "en": "Text, images, and PDFs/documents (no native audio or video input)."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia: ideal para revisar proyectos extensos y mantener coherencia global.",
+        "en": "Very large: ideal for reviewing large projects while keeping global consistency."
+      },
+      "speedDepthBalance": {
+        "es": "Prioriza la profundidad y el rigor; tarda algo más en responder que Sonnet.",
+        "en": "Prioritizes depth and rigor; takes a bit longer to reply than Sonnet."
+      },
+      "availablePlans": {
+        "es": "Claude Pro, Max y Ultra.",
+        "en": "Claude Pro, Max, and Ultra."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: gran criterio en programación exigente y casos límite. Evítalo en tareas rutinarias porque agota el límite rápido.",
+        "en": "Strength: sharp judgment on hard coding and edge cases. Skip it for routine tasks as it drains limits quickly."
+      },
+      "recommendedTasks": [
+        "coding",
+        "complex_architecture",
+        "research"
+      ]
+    },
+    {
+      "id": "claude_fable",
+      "familyId": "claude",
+      "name": "Claude Fable 5.2",
+      "access": "PAID",
+      "tagline": {
+        "es": "El modelo más potente de Anthropic para razonamiento muy exigente",
+        "en": "Anthropic's most powerful model for very demanding reasoning"
+      },
+      "consumptionLevel": "HIGH",
+      "consumptionLabel": {
+        "es": "Consumo alto · Resérvalo para los retos más complejos",
+        "en": "High usage · Reserve for your toughest challenges"
+      },
+      "reasoningTier": "DEEP",
+      "reasoningRecommendation": {
+        "es": "Razonamiento profundo máximo: dedica tiempo extra a planificar, verificar supuestos y resolver problemas largos.",
+        "en": "Maximum deep reasoning: spends extra effort planning, checking assumptions, and solving long problems."
+      },
+      "mainUse": {
+        "es": "Tareas largas y complejas de arquitectura, análisis científico o técnico avanzado y migraciones completas de proyectos.",
+        "en": "Long, complex architecture tasks, advanced technical or analytical work, and full project migrations."
+      },
+      "practicalExample": {
+        "es": "«Analiza todo el diseño de nuestra base de datos de pedidos y propón un plan por fases para evitar bloqueos sin parar el servicio.»",
+        "en": "\"Analyze our entire order database design and propose a phased plan to eliminate locks with zero downtime.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes y documentos/PDF (sin entrada nativa de audio ni vídeo).",
+        "en": "Text, images, and PDFs/documents (no native audio or video input)."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia: soporta documentación extensa y proyectos complejos en una sola sesión.",
+        "en": "Very large: supports extensive documentation and complex projects in one session."
+      },
+      "speedDepthBalance": {
+        "es": "Máxima profundidad a cambio de mayor tiempo de espera y alto consumo.",
+        "en": "Maximum depth in exchange for longer waits and heavy quota consumption."
+      },
+      "availablePlans": {
+        "es": "Claude Max y Ultra (en Pro solo mediante créditos adicionales).",
+        "en": "Claude Max and Ultra (on Pro only via extra usage credits)."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: resuelve los retos técnicos más difíciles de largo recorrido. Evítalo en uso diario: es excesivo y consume mucha cuota.",
+        "en": "Strength: tackles the hardest long-horizon technical challenges. Skip it for daily work—overkill and quota-heavy."
+      },
+      "recommendedTasks": [
+        "complex_architecture",
+        "research",
+        "coding"
+      ]
+    },
+    {
+      "id": "chatgpt_fast",
+      "familyId": "chatgpt",
+      "name": "GPT-6 Luna",
+      "access": "FREE",
+      "tagline": {
+        "es": "Muy veloz para el día a día, ideas rápidas y organización personal",
+        "en": "Very fast for everyday life, quick brainstorming, and personal organization"
+      },
+      "consumptionLevel": "LOW",
+      "consumptionLabel": {
+        "es": "Consumo bajo · Perfecto para muchas consultas breves",
+        "en": "Low usage · Great for lots of short everyday chats"
+      },
+      "reasoningTier": "FAST",
+      "reasoningRecommendation": {
+        "es": "Responde de inmediato sin aplicar razonamiento prolongado, ahorrando cuota en cada consulta.",
+        "en": "Responds immediately without extended reasoning, saving quota on every prompt."
+      },
+      "mainUse": {
+        "es": "Planificar menús o viajes sencillos, generar ideas, resolver dudas generales y redactar respuestas rápidas.",
+        "en": "Planning simple meals or trips, brainstorming ideas, general Q&A, and drafting quick replies."
+      },
+      "practicalExample": {
+        "es": "«Dame 5 ideas de cenas rápidas de 15 minutos con pollo, arroz y verduras que tengo en la nevera.»",
+        "en": "\"Give me 5 quick 15-minute dinner ideas using chicken, rice, and vegetables from my fridge.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes y documentos sencillos (con límites según el plan).",
+        "en": "Text, images, and basic documents (subject to plan limits)."
+      },
+      "contextCapacity": {
+        "es": "Amplia: sobrada para conversaciones cotidianas y textos medianos.",
+        "en": "Large: plenty for everyday conversations and medium-sized documents."
+      },
+      "speedDepthBalance": {
+        "es": "Velocidad máxima con profundidad básica para respuestas al instante.",
+        "en": "Top speed with basic depth for instant answers."
+      },
+      "availablePlans": {
+        "es": "ChatGPT Free y ChatGPT Go.",
+        "en": "ChatGPT Free and ChatGPT Go."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: inmediato y gratuito para consultas frecuentes. Evítalo en programación compleja o análisis que requieran mucho rigor.",
+        "en": "Strength: instant and free for frequent questions. Skip it for complex coding or rigorous analysis."
+      },
+      "recommendedTasks": [
+        "daily_questions"
+      ]
+    },
+    {
+      "id": "chatgpt_balanced",
+      "familyId": "chatgpt",
+      "name": "GPT-6.2 Sol",
+      "access": "PAID",
+      "tagline": {
+        "es": "Versátil y claro para redactar, analizar y resolver problemas cotidianos",
+        "en": "Versatile and clear for writing, analysis, and thoughtful everyday tasks"
+      },
+      "consumptionLevel": "MEDIUM",
+      "consumptionLabel": {
+        "es": "Consumo medio · Equilibrio cómodo entre calidad y gasto",
+        "en": "Medium usage · Comfortable balance of quality and quota"
+      },
+      "reasoningTier": "BALANCED",
+      "reasoningRecommendation": {
+        "es": "El selector arranca en nivel instantáneo y permite subir el esfuerzo de razonamiento según la dificultad de la pregunta.",
+        "en": "The picker starts at Instant and lets you increase the reasoning effort depending on how tricky your question is."
+      },
+      "mainUse": {
+        "es": "Dudas complejas del día a día, comparativas de compra, preparación de presentaciones y apoyo general en código.",
+        "en": "Nuanced everyday questions, purchase comparisons, presentation prep, and general coding help."
+      },
+      "practicalExample": {
+        "es": "«Compara estas dos tarifas de luz según nuestro horario en casa y dime cuál nos conviene más al año.»",
+        "en": "\"Compare these two electricity plans based on when we are home and estimate which saves more per year.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes, capturas de pantalla y documentos.",
+        "en": "Text, images, screenshots, and documents."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia: gestiona documentos largos y conversaciones extensas con comodidad.",
+        "en": "Very large: handles long documents and extended conversations comfortably."
+      },
+      "speedDepthBalance": {
+        "es": "Equilibrio flexible: ágil por defecto y más profundo cuando subes el esfuerzo.",
+        "en": "Flexible balance: quick by default and deeper when you dial up effort."
+      },
+      "availablePlans": {
+        "es": "ChatGPT Plus y ChatGPT Pro.",
+        "en": "ChatGPT Plus and ChatGPT Pro."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: muy claro y versátil para el trabajo diario. Evítalo si necesitas máxima potencia técnica o vídeo/audio nativo.",
+        "en": "Strength: clear and versatile for daily work. Skip it when you need peak technical depth or native audio/video."
+      },
+      "recommendedTasks": [
+        "daily_questions",
+        "research",
+        "coding"
+      ]
+    },
+    {
+      "id": "chatgpt_deep",
+      "familyId": "chatgpt",
+      "name": "GPT-6.3 Astra",
+      "access": "PAID",
+      "tagline": {
+        "es": "Máxima potencia para diseñar sistemas complejos y planes estratégicos",
+        "en": "Maximum power for complex system design and strategic planning"
+      },
+      "consumptionLevel": "HIGH",
+      "consumptionLabel": {
+        "es": "Consumo alto · Gasta mucha cuota en cada consulta",
+        "en": "High usage · Uses significant quota per request"
+      },
+      "reasoningTier": "DEEP",
+      "reasoningRecommendation": {
+        "es": "Ofrece los niveles Instant, Light, Medium, High, Extra High y Pro según tu plan: usa High, Extra High o Pro para análisis de sistemas complejos.",
+        "en": "Offers Instant, Light, Medium, High, Extra High, and Pro levels depending on your plan: use High, Extra High, or Pro for complex system design."
+      },
+      "mainUse": {
+        "es": "Diseñar arquitecturas de software desde cero, evaluar riesgos técnicos, planificar migraciones y resolver retos difíciles.",
+        "en": "Designing software architectures from scratch, evaluating technical risks, planning migrations, and hard problem-solving."
+      },
+      "practicalExample": {
+        "es": "«Diseña la arquitectura de una app de reservas para 50 clínicas evitando citas duplicadas aunque falle internet.»",
+        "en": "\"Design the architecture for a booking app across 50 clinics that prevents double-booking even offline.\""
+      },
+      "supportedInputs": {
+        "es": "Texto, imágenes, documentos, audio y vídeo de forma nativa.",
+        "en": "Text, images, documents, audio, and video natively."
+      },
+      "contextCapacity": {
+        "es": "Muy amplia: admite grandes volúmenes de archivos y proyectos largos en un mismo hilo.",
+        "en": "Very large: handles big batches of files and long projects in a single thread."
+      },
+      "speedDepthBalance": {
+        "es": "Prioriza la máxima profundidad; en niveles altos de razonamiento tarda más en responder.",
+        "en": "Prioritizes maximum depth; higher reasoning levels take longer to answer."
+      },
+      "availablePlans": {
+        "es": "ChatGPT Plus (con niveles limitados) y ChatGPT Pro (acceso completo).",
+        "en": "ChatGPT Plus (limited tiers) and ChatGPT Pro (full access)."
+      },
+      "honestTake": {
+        "es": "Punto fuerte: gran potencia multimodal y de planificación compleja. Evítalo para preguntas sencillas por su alto consumo de cuota.",
+        "en": "Strength: top multimodal power and complex planning. Skip it for simple questions due to heavy quota usage."
+      },
+      "recommendedTasks": [
+        "complex_architecture",
+        "coding",
+        "research"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "task": "daily_questions",
+      "priority": "save_quota",
+      "primaryModelId": "gemini_auto",
+      "alternativeModelIds": [
+        "claude_fast",
+        "chatgpt_fast"
+      ],
+      "reason": {
+        "es": "Disponible gratis: ajusta el modelo y el esfuerzo por sí solo para responder rápido gastando el mínimo.",
+        "en": "Available for free: adjusts model and effort automatically for fast replies with minimal quota use."
+      }
+    },
+    {
+      "task": "daily_questions",
+      "priority": "max_quality",
+      "primaryModelId": "chatgpt_balanced",
+      "alternativeModelIds": [
+        "gemini_neon",
+        "claude_balanced"
+      ],
+      "reason": {
+        "es": "Aporta explicaciones muy cuidadas y útiles en preguntas cotidianas sin disparar el consumo.",
+        "en": "Delivers thoughtful, well-structured everyday answers without wasting top-tier quota."
+      }
+    },
+    {
+      "task": "coding",
+      "priority": "save_quota",
+      "primaryModelId": "claude_balanced",
+      "alternativeModelIds": [
+        "gemini_helium",
+        "chatgpt_balanced"
+      ],
+      "reason": {
+        "es": "Disponible gratis: ofrece código limpio y fiable con un consumo medio ideal para sesiones largas.",
+        "en": "Available for free: produces clean, reliable code at medium usage—ideal for long coding sessions."
+      }
+    },
+    {
+      "task": "coding",
+      "priority": "max_quality",
+      "primaryModelId": "claude_deep",
+      "alternativeModelIds": [
+        "gemini_carbon",
+        "chatgpt_deep"
+      ],
+      "reason": {
+        "es": "Analiza el contexto completo y detecta casos límite complejos antes de escribir código.",
+        "en": "Reasons across full context and catches tricky edge cases before writing code."
+      }
+    },
+    {
+      "task": "research",
+      "priority": "save_quota",
+      "primaryModelId": "claude_balanced",
+      "alternativeModelIds": [
+        "gemini_helium",
+        "chatgpt_balanced"
+      ],
+      "reason": {
+        "es": "Disponible gratis: resume y contrasta documentos largos con claridad manteniendo un gasto moderado.",
+        "en": "Available for free: summarizes and compares long documents clearly while keeping usage moderate."
+      }
+    },
+    {
+      "task": "research",
+      "priority": "max_quality",
+      "primaryModelId": "gemini_carbon",
+      "alternativeModelIds": [
+        "claude_deep",
+        "chatgpt_deep"
+      ],
+      "reason": {
+        "es": "Profundiza en múltiples fuentes extensas para sintetizar conclusiones rigurosas.",
+        "en": "Dives deep across large sources to synthesize thorough, well-verified conclusions."
+      }
+    },
+    {
+      "task": "complex_architecture",
+      "priority": "save_quota",
+      "primaryModelId": "claude_balanced",
+      "alternativeModelIds": [
+        "gemini_neon",
+        "chatgpt_balanced"
+      ],
+      "reason": {
+        "es": "Permite explorar diseños técnicos y comparar opciones con buen criterio sin consumo rojo.",
+        "en": "Lets you explore technical designs and trade-offs thoughtfully without red-tier usage."
+      }
+    },
+    {
+      "task": "complex_architecture",
+      "priority": "max_quality",
+      "primaryModelId": "chatgpt_deep",
+      "alternativeModelIds": [
+        "gemini_carbon",
+        "claude_fable"
+      ],
+      "reason": {
+        "es": "Evalúa alternativas, cuellos de botella y riesgos de extremo a extremo con máximo razonamiento.",
+        "en": "Evaluates alternatives, bottlenecks, and end-to-end risks with maximum reasoning."
+      }
+    }
+  ]
+}
