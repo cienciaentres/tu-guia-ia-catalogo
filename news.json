@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T04:13:49Z",
-  "count": 20,
+  "updated_at": "2026-12-20T04:26:51Z",
+  "count": 24,
   "news": [
     {
       "title": "Introducing Gemini Helium",
@@ -53,7 +53,7 @@
       "company": "openai",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "summary_es": "GPT-5.6 acelera el uso de opiniones y cortes de token en comparación con GPT-5.5, mientras que GPT-6 aumenta la parte de los resultados de fallos los usuarios actúan en un 20%.",
+      "summary_es": "GPT-5.6 acelera las revisiones y cortes de uso token en comparación con GPT-5.5, mientras que GPT-6 aumenta la parte de los resultados de fallos los usuarios actúan en un 20%.",
       "url": "https://openai.com/business/customer-stories/qodo"
     },
     {
@@ -103,21 +103,12 @@
     },
     {
       "title": "What artists taught us about creative tools in 2026",
-      "title_es": "Lo que los artistas nos enseñaron sobre herramientas creativas en 2026",
+      "title_es": "Lo que los artistas nos enseñaron sobre las herramientas creativas en 2026",
       "company": "gemini",
       "published_at": "2026-12-17T14:00:00Z",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "summary_es": "Los cineastas, músicos, diseñadores y curadores nos mostraron lo que necesitan de herramientas creativas. Aquí hay 4 tomas de 2026.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "title_es": "PerfectTed está haciendo la ventaja de AI todo el mundo",
-      "company": "openai",
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "summary_es": "Descubra cómo PerfectTed utiliza ChatGPT, Codex y OpenAI API para desbloquear la creatividad, automatizar los flujos de trabajo y empoderar a su equipo para escalar una marca global matcha.",
-      "url": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -138,26 +129,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "title_es": "Cómo Deutsche Telekom convierte la conversación en conexión",
-      "company": "openai",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "summary_es": "Descubra cómo Deutsche Telekom utiliza los modelos OpenAI y Codex para construir la traducción de IA en tiempo real en llamadas telefónicas, rompiendo barreras lingüísticas y acelerando la innovación.",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "title_es": "Cómo Brex está probando Daybreak para acelerar las críticas de seguridad",
-      "company": "openai",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "summary_es": "Brex está probando Daybreak en seguridad de aplicaciones. Su jefe de confianza comparte lo que los ingenieros aprendieron sobre priorizar las alertas durante los exámenes tempranos.",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-    },
-    {
       "title": "Advancing the Model Hardware Standard with Arm",
-      "title_es": "Advancing the Model Hardware Standard with Arm",
+      "title_es": "Avanzando el estándar de hardware modelo con Arm",
       "company": "anthropic",
       "published_at": "2026-12-16T00:00:00Z",
       "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
@@ -181,6 +154,69 @@
       "summary": "",
       "summary_es": "",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "title_es": "Un agente creativo más útil en Google Flow",
+      "company": "gemini",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "summary_es": "El agente de Google Flow introduce la vista previa experimental para AI Ultra, ayudando a convertir los calzoncillos en vídeos multi-shot terminados en un espacio de trabajo.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "title_es": "Disrupción del uso de Claude en una operación engañosa de reclutamiento para la guerra de Rusia en Ucrania",
+      "company": "anthropic",
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "summary_es": "Nuestro informe detalla cómo Claude fue utilizado en una operación para reclutar engañosamente a extranjeros para la guerra de Rusia contra Ucrania, y cómo respondimos.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "title_es": "Principios de política para incrustar evaluadores independientes en compañías fronterizas de IA",
+      "company": "anthropic",
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "summary_es": "Seven principles for laws that would embed independent evaluadotors inside border AI companies, covering access, independence, public reporting, and government action.",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "title_es": "Actualización de la alineación y evaluaciones del riesgo AI R plagaD de nuestro Informe de Riesgo de Agosto",
+      "company": "anthropic",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "summary_es": "Actualización de la alineación y evaluaciones del riesgo AI R plagaD de nuestro Informe de Riesgo de Agosto Estamos publicando dos actualizaciones de nuestro Informe de Riesgo de 2026 de agosto, sobre el riesgo catastrófico de la desalineación y de la investigación y desarrollo automatizados de IA.",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title_es": "Declaración conjunta de Antrópico y OpenAI sobre los recientes avances en la criptografía",
+      "company": "anthropic",
+      "published_at": "2026-12-05T00:00:00Z",
+      "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased…",
+      "summary_es": "Declaración conjunta de Anthropic y OpenAI sobre los recientes avances en la criptografía Publicamos una declaración conjunta con OpenAI sobre los recientes avances en la criptografía, incluyendo debilidades que nuestros investigadores encontraron por separado mientras probamos...",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+      "title_es": "Antrópico anuncia el cierre de la oferta pública inicial, incluyendo el ejercicio completo de la opción de los escritores para comprar acciones adicionales, y el cierre de la colocación privada concurrente",
+      "company": "anthropic",
+      "published_at": "2026-11-20T00:00:00Z",
+      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters…",
+      "summary_es": "Hoy Antrópico, PBC anunció el cierre de su oferta pública inicial de un agregado de 1.127 millones de acciones de su Clase Un stock común a un precio de oferta pública de $83.00 por acción, incluyendo el ejercicio completo por los autores...",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "title": "Anthropic prices initial public offering",
+      "title_es": "Oferta pública inicial de precios antrópicos",
+      "company": "anthropic",
+      "published_at": "2026-11-18T00:00:00Z",
+      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+      "summary_es": "Hoy Antrópico, PBC precio su oferta pública inicial de su stock común Clase A.",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
     }
   ]
 }
