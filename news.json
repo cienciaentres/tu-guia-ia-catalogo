@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:28:21Z",
+  "updated_at": "2026-12-20T04:31:25Z",
   "count": 24,
   "news": [
     {
@@ -17,7 +17,7 @@
       "company": "openai",
       "published_at": "2026-12-18T11:30:00Z",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "summary_es": "OpenAI mide la supervisión humana en la investigación de IA, rastreando las decisiones que Codex toma al diseñar experimentos y con qué frecuencia los investigadores pueden identificarlos.",
+      "summary_es": "OpenAI mide la supervisión humana en la investigación AI, rastreando las decisiones que Codex toma al diseñar experimentos y con qué frecuencia los investigadores pueden identificarlos.",
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
@@ -35,12 +35,12 @@
       "company": "openai",
       "published_at": "2026-12-18T08:00:00Z",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "summary_es": "GPT-Live-1.2 trae vídeo de dúplex completo a ChatGPT y OpenAI API. Puede ver lo que compartes mientras te escuchas y respondes en tiempo real.",
+      "summary_es": "GPT-Live-1.2 trae vídeo de dúplex completo a ChatGPT y la API OpenAI. Puede ver lo que compartes mientras te escuchas y respondes en tiempo real.",
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "title_es": "Cómo una pequeña empresa de riqueza pone ChatGPT, Codex y puntos a trabajar",
+      "title_es": "Cómo una pequeña empresa de riqueza pone ChatGPT, Codex, y puntos para trabajar",
       "company": "openai",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
@@ -62,7 +62,7 @@
       "company": "openai",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summary_es": "Utilice ChatGPT for Marketing para convertir la investigación del cliente en informes de campaña, correos electrónicos de marca, anuncios y videos con el nuevo plugin de Marketing.",
+      "summary_es": "Utilice ChatGPT para Marketing para convertir la investigación del cliente en informes de campaña, correos electrónicos de marca, anuncios y videos con el nuevo plugin de Marketing.",
       "url": "https://openai.com/index/market-beyond-your-means"
     },
     {
@@ -71,7 +71,7 @@
       "company": "openai",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "summary_es": "Los modelos de OpenAI surgieron inferencia en fichas de Etched. En 28 horas, construyeron y optimizaron un kernel Kimi-K3 para alcanzar el 97% de su techo de rendimiento estimado.",
+      "summary_es": "Los modelos OpenAI crearon inferencia en chips Etched. En 28 horas, construyeron y optimizaron un kernel Kimi-K3 para alcanzar el 97% de su techo de rendimiento estimado.",
       "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
@@ -80,7 +80,7 @@
       "company": "anthropic",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "summary_es": "Nuestro oficial responsable de escalado, Sam McCandlish, explica por qué Anthropic bloqueará la investigación de preentrenamiento en nuestro próximo modelo de Opus y ralentizará lo rápido que Claude mejora en la investigación y desarrollo de LLM.",
+      "summary_es": "Nuestro oficial responsable de escalado, Sam McCandlish, explica por qué Anthropic bloqueará la investigación de preentrenamiento en nuestro próximo modelo Opus y ralentizará lo rápido que Claude mejora en investigación y desarrollo de LLM.",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "title_es": "Disrupción del uso de Claude en una operación engañosa de reclutamiento para la guerra de Rusia en Ucrania",
+      "title_es": "Disrupción del uso de Claude en una operación de reclutamiento engañoso para la guerra de Rusia en Ucrania",
       "company": "anthropic",
       "published_at": "2026-12-15T00:00:00Z",
       "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
@@ -184,38 +184,38 @@
     },
     {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "title_es": "Actualización de la alineación y evaluaciones del riesgo AI R plagaD de nuestro Informe de Riesgo de Agosto",
+      "title_es": "Actualización de la alineación y evaluaciones del riesgo AI R&D de nuestro Informe de Riesgo de Agosto",
       "company": "anthropic",
       "published_at": "2026-12-10T00:00:00Z",
       "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "summary_es": "Actualización de la alineación y evaluaciones del riesgo AI R plagaD de nuestro Informe de Riesgo de Agosto Estamos publicando dos actualizaciones de nuestro Informe de Riesgo de 2026 de agosto, sobre el riesgo catastrófico de la desalineación y de la investigación y desarrollo automatizados de IA.",
+      "summary_es": "Actualización de la alineación y evaluaciones del riesgo AI R&D de nuestro Informe de Riesgo de Agosto Estamos publicando dos actualizaciones de nuestro Informe de Riesgo de 2026 de agosto, sobre el riesgo catastrófico de la desalineación y de la investigación y desarrollo automatizados de IA.",
       "url": "https://www.anthropic.com/news/risk-report-updates"
     },
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "title_es": "Declaración conjunta de Antrópico y OpenAI sobre los recientes avances en la criptografía",
+      "title_es": "Declaración conjunta de Anthropic y OpenAI sobre los avances recientes en la criptografía",
       "company": "anthropic",
       "published_at": "2026-12-05T00:00:00Z",
       "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased…",
-      "summary_es": "Declaración conjunta de Anthropic y OpenAI sobre los recientes avances en la criptografía Publicamos una declaración conjunta con OpenAI sobre los recientes avances en la criptografía, incluyendo debilidades que nuestros investigadores encontraron por separado mientras probamos...",
+      "summary_es": "Declaración conjunta de Anthropic y OpenAI sobre los recientes avances en criptografía Estamos publicando una declaración conjunta con OpenAI sobre los recientes avances en criptografía, incluyendo debilidades que nuestros investigadores encontraron por separado mientras probamos...",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
       "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "title_es": "Antrópico anuncia el cierre de la oferta pública inicial, incluyendo el ejercicio completo de la opción de los escritores para comprar acciones adicionales, y el cierre de la colocación privada concurrente",
+      "title_es": "Anthropic anuncia el cierre de la oferta pública inicial, incluyendo el ejercicio completo de la opción de los escritores para comprar acciones adicionales, y el cierre de la colocación privada concurrente",
       "company": "anthropic",
       "published_at": "2026-11-20T00:00:00Z",
       "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters…",
-      "summary_es": "Hoy Antrópico, PBC anunció el cierre de su oferta pública inicial de un agregado de 1.127 millones de acciones de su Clase Un stock común a un precio de oferta pública de $83.00 por acción, incluyendo el ejercicio completo por los autores...",
+      "summary_es": "Hoy Anthropic, PBC anunció el cierre de su oferta pública inicial de un conjunto de 1.127 millones de acciones de su acción común Clase A a un precio de oferta pública de $83.00 por acción, incluyendo el ejercicio completo por los autores...",
       "url": "https://www.anthropic.com/news/ipo-close"
     },
     {
       "title": "Anthropic prices initial public offering",
-      "title_es": "Oferta pública inicial de precios antrópicos",
+      "title_es": "Anthropic precios oferta pública inicial",
       "company": "anthropic",
       "published_at": "2026-11-18T00:00:00Z",
       "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-      "summary_es": "Hoy Antrópico, PBC precio su oferta pública inicial de su stock común Clase A.",
+      "summary_es": "Hoy Anthropic, PBC precio su oferta pública inicial de su stock común Clase A.",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
     }
   ]
