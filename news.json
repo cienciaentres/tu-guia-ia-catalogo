@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-20T12:32:26Z",
+  "updated_at": "2026-12-21T15:40:41Z",
   "count": 24,
   "news": [
+    {
+      "title": "Introducing OpenAI Voyager",
+      "title_es": "Presentación de OpenAI Voyager",
+      "company": "openai",
+      "published_at": "2026-12-21T14:00:00Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summary_es": "OpenAI Voyager es un nuevo programa que da a las empresas e investigadores acceso a los próximos saltos importantes en las capacidades de IA para resolver problemas de larga data y lograr resultados previamente imposibles.",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "title_es": "GPT-Ada ayuda a los físicos a progresar en problemas de décadas",
+      "company": "openai",
+      "published_at": "2026-12-21T06:00:00Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary_es": "En dos preimpresiones, los físicos describen cómo GPT-Ada les ayudó a modelar un universo acelerado y a acercarse más a simular el Modelo Estándar en tiempo real.",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "title": "The next generation of game development",
+      "title_es": "La próxima generación del desarrollo del juego",
+      "company": "openai",
+      "published_at": "2026-12-21T05:44:00Z",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summary_es": "OpenAI utilizó GPT-Ada para construir dos juegos en dos semanas. Adaptamos CRITTERZ con los cineastas y construimos Bite Size Town desde cero.",
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
     {
       "title": "Introducing Gemini Helium",
       "title_es": "Presentación de Gemini Helium",
@@ -39,24 +66,6 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "title_es": "Cómo una pequeña empresa de riqueza pone ChatGPT, Codex, y puntos para trabajar",
-      "company": "openai",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "summary_es": "Abundance Wealth Counselors aprovecha AI para automatizar el papeleo, construir herramientas personalizadas y capturar problemas antes de que se conviertan en problemas.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "title_es": "Qodo revisa el código 1.5x tan rápido con 50% menos fichas",
-      "company": "openai",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "summary_es": "GPT-5.6 acelera las revisiones y cortes de uso token en comparación con GPT-5.5, mientras que GPT-6 aumenta la parte de los resultados de fallos los usuarios actúan en un 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo"
-    },
-    {
       "title": "Market beyond your means",
       "title_es": "Mercado más allá de sus medios",
       "company": "openai",
@@ -66,13 +75,13 @@
       "url": "https://openai.com/index/market-beyond-your-means"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "title_es": "De mejores modelos a una inferencia más rápida con Etched",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "title_es": "Cómo una pequeña empresa de riqueza pone ChatGPT, Codex, y puntos para trabajar",
       "company": "openai",
       "published_at": "2026-12-18T00:00:00Z",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "summary_es": "Los modelos OpenAI crearon inferencia en chips Etched. En 28 horas, construyeron y optimizaron un kernel Kimi-K3 para alcanzar el 97% de su techo de rendimiento estimado.",
-      "url": "https://openai.com/index/faster-inference-with-etched"
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summary_es": "Abundance Wealth Counselors aprovecha AI para automatizar el papeleo, construir herramientas personalizadas y capturar problemas antes de que se conviertan en problemas.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     {
       "title": "Expanding our safeguards on AI research",
@@ -82,15 +91,6 @@
       "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
       "summary_es": "Nuestro oficial responsable de escalado, Sam McCandlish, explica por qué Anthropic bloqueará la investigación de preentrenamiento en nuestro próximo modelo Opus y ralentizará lo rápido que Claude mejora en investigación y desarrollo de LLM.",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    },
-    {
-      "title": "Global post-election report",
-      "title_es": "Informe mundial posterior a las elecciones",
-      "company": "openai",
-      "published_at": "2026-12-17T17:00:00Z",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "summary_es": "OpenAI revisa cómo ChatGPT ayudó a los votantes a encontrar información confiable en 2026. El informe abarca los esfuerzos por frenar el uso indebido de la IA y proteger los sistemas electorales.",
-      "url": "https://openai.com/index/global-post-election-report"
     },
     {
       "title": "A new fund to help scientists validate AI-generated ideas",
@@ -103,7 +103,7 @@
     },
     {
       "title": "What artists taught us about creative tools in 2026",
-      "title_es": "Lo que los artistas nos enseñaron sobre las herramientas creativas en 2026",
+      "title_es": "Lo que los artistas nos enseñaron sobre herramientas creativas en 2026",
       "company": "gemini",
       "published_at": "2026-12-17T14:00:00Z",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
