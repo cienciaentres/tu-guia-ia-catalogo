@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-21T15:40:41Z",
+  "updated_at": "2026-12-22T14:16:22Z",
   "count": 24,
   "news": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "title_es": "Llevar control de seguridad en tiempo real a agentes de inteligencia artificial",
+      "company": "gemini",
+      "published_at": "2026-12-22T14:02:46Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "summary_es": "Una evaluación temprana del agente integrado de supervisión de seguridad de Google DeepMind.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "title_es": "70 de nuestros consejos y consejos más útiles de 2026",
+      "company": "gemini",
+      "published_at": "2026-12-21T16:00:00Z",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "summary_es": "Aquí están 70 de los consejos de IA más útiles de Google y sugerencias de 2026 para Gemini, Gemini Notebook, AI Mode in Search, Google Fotos, y más.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
     {
       "title": "Introducing OpenAI Voyager",
       "title_es": "Presentación de OpenAI Voyager",
@@ -28,6 +46,42 @@
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_es": "OpenAI utilizó GPT-Ada para construir dos juegos en dos semanas. Adaptamos CRITTERZ con los cineastas y construimos Bite Size Town desde cero.",
       "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "title_es": "Hebbia obtiene la respuesta correcta en 40% menos pasos con GPT-6.3",
+      "company": "openai",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary_es": "Con GPT-6.3 Astra, Hebbia ayuda a los equipos a dedicar menos tiempo a juntar números y más tiempo pesando lo que significan.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "title_es": "Introduciendo GPT‐6.2 Modelos cibercríticos y cibernéticos en Daybreak",
+      "company": "openai",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summary_es": "Conoce el nuevo modelo de ciberseguridad GPT-6.2 Cyber, OpenAI para investigación de vulnerabilidad e ingeniería inversa binaria, con acceso temprano a través de Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "title_es": "Actualización de la constitución de Claude",
+      "company": "anthropic",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "summary_es": "Actualización de la constitución de Claude Hemos actualizado la constitución de Claude, que describe el carácter y el comportamiento que buscamos en el entrenamiento de Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "title_es": "Piloto de un límite de velocidad para la automejoración de AI",
+      "company": "anthropic",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "summary_es": "Lo que aprendimos de tener un nuevo modelo de frontera de la investigación de capacidades durante 14 días.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
     },
     {
       "title": "Introducing Gemini Helium",
@@ -66,24 +120,6 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
-      "title": "Market beyond your means",
-      "title_es": "Mercado más allá de sus medios",
-      "company": "openai",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summary_es": "Utilice ChatGPT para Marketing para convertir la investigación del cliente en informes de campaña, correos electrónicos de marca, anuncios y videos con el nuevo plugin de Marketing.",
-      "url": "https://openai.com/index/market-beyond-your-means"
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "title_es": "Cómo una pequeña empresa de riqueza pone ChatGPT, Codex, y puntos para trabajar",
-      "company": "openai",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "summary_es": "Abundance Wealth Counselors aprovecha AI para automatizar el papeleo, construir herramientas personalizadas y capturar problemas antes de que se conviertan en problemas.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
-    },
-    {
       "title": "Expanding our safeguards on AI research",
       "title_es": "Ampliación de nuestras salvaguardias en la investigación de AI",
       "company": "anthropic",
@@ -103,7 +139,7 @@
     },
     {
       "title": "What artists taught us about creative tools in 2026",
-      "title_es": "Lo que los artistas nos enseñaron sobre herramientas creativas en 2026",
+      "title_es": "Lo que los artistas nos enseñaron sobre las herramientas creativas en 2026",
       "company": "gemini",
       "published_at": "2026-12-17T14:00:00Z",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
@@ -147,24 +183,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "title_es": "Lyria 4: Evolución de la generación de música en la coproducción",
-      "company": "gemini",
-      "published_at": "2026-12-15T18:01:30Z",
-      "summary": "",
-      "summary_es": "",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "title_es": "Un agente creativo más útil en Google Flow",
-      "company": "gemini",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "summary_es": "El agente de Google Flow introduce la vista previa experimental para AI Ultra, ayudando a convertir los calzoncillos en vídeos multi-shot terminados en un espacio de trabajo.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-    },
-    {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "title_es": "Disrupción del uso de Claude en una operación de reclutamiento engañoso para la guerra de Rusia en Ucrania",
       "company": "anthropic",
@@ -187,8 +205,8 @@
       "title_es": "Actualización de la alineación y evaluaciones del riesgo AI R&D de nuestro Informe de Riesgo de Agosto",
       "company": "anthropic",
       "published_at": "2026-12-10T00:00:00Z",
-      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "summary_es": "Actualización de la alineación y evaluaciones del riesgo AI R&D de nuestro Informe de Riesgo de Agosto Estamos publicando dos actualizaciones de nuestro Informe de Riesgo de 2026 de agosto, sobre el riesgo catastrófico de la desalineación y de la investigación y desarrollo automatizados de IA.",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "summary_es": "Estamos publicando dos actualizaciones de nuestro Informe de Riesgo 2026 de agosto, sobre el riesgo catastrófico de la desalineación y de la investigación y desarrollo automatizados de IA.",
       "url": "https://www.anthropic.com/news/risk-report-updates"
     },
     {
@@ -199,24 +217,6 @@
       "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased…",
       "summary_es": "Declaración conjunta de Anthropic y OpenAI sobre los recientes avances en criptografía Estamos publicando una declaración conjunta con OpenAI sobre los recientes avances en criptografía, incluyendo debilidades que nuestros investigadores encontraron por separado mientras probamos...",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    {
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "title_es": "Anthropic anuncia el cierre de la oferta pública inicial, incluyendo el ejercicio completo de la opción de los escritores para comprar acciones adicionales, y el cierre de la colocación privada concurrente",
-      "company": "anthropic",
-      "published_at": "2026-11-20T00:00:00Z",
-      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters…",
-      "summary_es": "Hoy Anthropic, PBC anunció el cierre de su oferta pública inicial de un conjunto de 1.127 millones de acciones de su acción común Clase A a un precio de oferta pública de $83.00 por acción, incluyendo el ejercicio completo por los autores...",
-      "url": "https://www.anthropic.com/news/ipo-close"
-    },
-    {
-      "title": "Anthropic prices initial public offering",
-      "title_es": "Anthropic precios oferta pública inicial",
-      "company": "anthropic",
-      "published_at": "2026-11-18T00:00:00Z",
-      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-      "summary_es": "Hoy Anthropic, PBC precio su oferta pública inicial de su stock común Clase A.",
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
     }
   ]
 }
