@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-22T14:16:22Z",
+  "updated_at": "2026-12-23T13:58:35Z",
   "count": 24,
   "news": [
+    {
+      "title": "How we got Gemini back to the frontier",
+      "title_es": "Cómo conseguimos a Gemini de vuelta a la frontera",
+      "company": "gemini",
+      "published_at": "2026-12-22T19:20:00Z",
+      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "summary_es": "Melvin Johnson comparte cómo su equipo reconstruyó Gemini post-entrenamiento, construye agentes seguros, y pruebas diarias con 100.000 ingenieros de Google.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title_es": "El nuevo ChatGPT para Servicios Financieros se vuelve más inteligente con GPT-6.3 Astra",
+      "company": "openai",
+      "published_at": "2026-12-22T19:00:00Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary_es": "Explore el nuevo ChatGPT para Servicios Financieros con GPT-6.3 Astra: mayor razonamiento financiero, mejor búsqueda financiera, herramientas de selección de empresas y datos financieros ampliados.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
     {
       "title": "Bringing real-time security oversight to AI agents",
       "title_es": "Llevar control de seguridad en tiempo real a agentes de inteligencia artificial",
@@ -10,6 +28,24 @@
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "summary_es": "Una evaluación temprana del agente integrado de supervisión de seguridad de Google DeepMind.",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "title_es": "Una actualización sobre el enfoque de OpenAI para casos de seguridad",
+      "company": "openai",
+      "published_at": "2026-12-22T12:00:00Z",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summary_es": "OpenAI utiliza casos de seguridad para decidir cuándo iniciar o detener una carrera de entrenamiento. Explicamos cómo los equipos evalúan la alineación, la contención y la vigilancia.",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "title_es": "Apertura de una Oficina OpenAI en Canadá",
+      "company": "openai",
+      "published_at": "2026-12-22T00:00:00Z",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "summary_es": "OpenAI está inaugurando una oficina en Toronto y contratando localmente. Vea cómo las empresas canadienses utilizan AI para gestionar el inventario y revisar los documentos financieros.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
       "title": "70 of our most helpful tips and prompts of 2026",
@@ -93,33 +129,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "title_es": "Permanecer en el bucle: Medición de la supervisión humana de la investigación de IA mediada por agentes",
-      "company": "openai",
-      "published_at": "2026-12-18T11:30:00Z",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "summary_es": "OpenAI mide la supervisión humana en la investigación AI, rastreando las decisiones que Codex toma al diseñar experimentos y con qué frecuencia los investigadores pueden identificarlos.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "title_es": "Cómo construimos la interfaz de usuario inteligente en ChatGPT",
-      "company": "openai",
-      "published_at": "2026-12-18T08:00:00Z",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "summary_es": "Aprenda cómo OpenAI construyó Intelligent UI en ChatGPT usando un nuevo formato de respuesta, compilador del lado del servidor, tiempo de ejecución del cliente y renderizadores nativos de plataforma.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "title_es": "Presentación de GPT-Live-1.2 con vídeo de dúplex completo",
-      "company": "openai",
-      "published_at": "2026-12-18T08:00:00Z",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "summary_es": "GPT-Live-1.2 trae vídeo de dúplex completo a ChatGPT y la API OpenAI. Puede ver lo que compartes mientras te escuchas y respondes en tiempo real.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
       "title": "Expanding our safeguards on AI research",
       "title_es": "Ampliación de nuestras salvaguardias en la investigación de AI",
       "company": "anthropic",
@@ -172,15 +181,6 @@
       "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
       "summary_es": "Trabajamos con Arm y HHMI Janelia para ampliar la gama de dispositivos físicos que los agentes de inteligencia artificial pueden operar a través de la norma Modelo Hardware.",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "title_es": "Decisión Gemini 2: Modelo de decisión fronteriza",
-      "company": "gemini",
-      "published_at": "2026-12-15T21:00:00Z",
-      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
-      "summary_es": "Gemini Decisión 2: una actualización más rápida de la API de Decisiones de frontera con grandes ganancias en tareas de largo contexto, multimodal y de enrutamiento.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
     },
     {
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
