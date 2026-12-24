@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-23T13:58:35Z",
+  "updated_at": "2026-12-24T14:01:48Z",
   "count": 24,
   "news": [
+    {
+      "title": "Animating worlds",
+      "title_es": "Mundos imaginarios",
+      "company": "openai",
+      "published_at": "2026-12-23T00:00:00Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "summary_es": "Una vista previa más profunda de cómo los artistas pueden utilizar AI para crear y refinar animaciones totalmente editables.",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "title_es": "Un Sonnet para otra máquina",
+      "company": "openai",
+      "published_at": "2026-12-23T00:00:00Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "summary_es": "OpenAI investiga comportamientos creativos y sociales inesperados en equipos de agentes de IA y explora las implicaciones para la alineación y el control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
     {
       "title": "How we got Gemini back to the frontier",
       "title_es": "Cómo conseguimos a Gemini de vuelta a la frontera",
@@ -82,24 +100,6 @@
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_es": "OpenAI utilizó GPT-Ada para construir dos juegos en dos semanas. Adaptamos CRITTERZ con los cineastas y construimos Bite Size Town desde cero.",
       "url": "https://openai.com/index/next-generation-game-development"
-    },
-    {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "title_es": "Hebbia obtiene la respuesta correcta en 40% menos pasos con GPT-6.3",
-      "company": "openai",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "summary_es": "Con GPT-6.3 Astra, Hebbia ayuda a los equipos a dedicar menos tiempo a juntar números y más tiempo pesando lo que significan.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "title_es": "Introduciendo GPT‐6.2 Modelos cibercríticos y cibernéticos en Daybreak",
-      "company": "openai",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "summary_es": "Conoce el nuevo modelo de ciberseguridad GPT-6.2 Cyber, OpenAI para investigación de vulnerabilidad e ingeniería inversa binaria, con acceso temprano a través de Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
       "title": "Updating Claude’s constitution",
