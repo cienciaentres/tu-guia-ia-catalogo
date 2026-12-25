@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T14:01:48Z",
+  "updated_at": "2026-12-25T13:58:59Z",
   "count": 24,
   "news": [
     {
       "title": "Animating worlds",
-      "title_es": "Mundos imaginarios",
+      "title_es": "Mundos imaginativos",
       "company": "openai",
       "published_at": "2026-12-23T00:00:00Z",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
@@ -26,7 +26,7 @@
       "company": "gemini",
       "published_at": "2026-12-22T19:20:00Z",
       "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
-      "summary_es": "Melvin Johnson comparte cómo su equipo reconstruyó Gemini post-entrenamiento, construye agentes seguros, y pruebas diarias con 100.000 ingenieros de Google.",
+      "summary_es": "Melvin Johnson comparte cómo su equipo reconstruyó Gemini post-entrenamiento, construye agentes seguros y pruebas diarias con 100.000 ingenieros de Google.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
     },
     {
@@ -89,12 +89,12 @@
       "company": "openai",
       "published_at": "2026-12-21T06:00:00Z",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "summary_es": "En dos preimpresiones, los físicos describen cómo GPT-Ada les ayudó a modelar un universo acelerado y a acercarse más a simular el Modelo Estándar en tiempo real.",
+      "summary_es": "En dos preimpresiones, los físicos describen cómo GPT-Ada les ayudó a modelar un universo acelerado y a acercarse a simular el Modelo Estándar en tiempo real.",
       "url": "https://openai.com/index/gpt-ada-physics"
     },
     {
       "title": "The next generation of game development",
-      "title_es": "La próxima generación del desarrollo del juego",
+      "title_es": "La próxima generación de desarrollo del juego",
       "company": "openai",
       "published_at": "2026-12-21T05:44:00Z",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
@@ -112,7 +112,7 @@
     },
     {
       "title": "Piloting a speed limit on AI self-improvement",
-      "title_es": "Piloto de un límite de velocidad para la automejoración de AI",
+      "title_es": "Piloto de un límite de velocidad en la mejora de la IA",
       "company": "anthropic",
       "published_at": "2026-12-21T00:00:00Z",
       "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
@@ -125,7 +125,7 @@
       "company": "gemini",
       "published_at": "2026-12-18T16:00:00Z",
       "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-      "summary_es": "Gemini Helium trae la mejor velocidad y eficiencia de inteligencia de clase a cargas de trabajo de alto volumen, subagentes paralelos y tareas cotidianas.",
+      "summary_es": "Gemini Helium trae la mejor velocidad y eficiencia de inteligencia a cargas de trabajo de alto volumen, subagentes paralelos y tareas cotidianas.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
@@ -134,7 +134,7 @@
       "company": "anthropic",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "summary_es": "Nuestro oficial responsable de escalado, Sam McCandlish, explica por qué Anthropic bloqueará la investigación de preentrenamiento en nuestro próximo modelo Opus y ralentizará lo rápido que Claude mejora en investigación y desarrollo de LLM.",
+      "summary_es": "Nuestro Oficial responsable de escalado, Sam McCandlish, explica por qué Anthropic bloqueará la investigación de preentrenamiento en nuestro próximo modelo Opus y ralentizará lo rápido que Claude mejora en la investigación y desarrollo de LLM.",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     },
     {
@@ -152,7 +152,7 @@
       "company": "gemini",
       "published_at": "2026-12-17T14:00:00Z",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "summary_es": "Los cineastas, músicos, diseñadores y curadores nos mostraron lo que necesitan de herramientas creativas. Aquí hay 4 tomas de 2026.",
+      "summary_es": "Los cineastas, músicos, diseñadores y curadores nos mostraron lo que necesitan de herramientas creativas. Aquí hay 4 escapadas de 2026.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
     },
     {
